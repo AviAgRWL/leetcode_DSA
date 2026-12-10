@@ -4,16 +4,8 @@ class Solution {
 
         for (int i =0;i<patterns.length;i++)
         {
-            int  n =patterns[i].length();
-            int l=0,r=l+n;
-            while (r<=word.length())
-            {
-                if(word.substring(l,r).equals(patterns[i])){
-                c++;
-                break;}
-                r++;
-                l++;
-            }
+            if(word.contains(patterns[i]))
+            c++;
         }
         return c;
         
